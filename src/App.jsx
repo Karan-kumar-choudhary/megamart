@@ -1,12 +1,12 @@
 import React from 'react'
-import AppRoutes from './routes/AppRoutes'
-import Phone from "./components/Phone"
+
+import Home from './pages/home/Home'
 
 const App = () => {
   return (
     <div>
       
-       <Phone/>
+     <Home/>
     </div>
   )
 }
