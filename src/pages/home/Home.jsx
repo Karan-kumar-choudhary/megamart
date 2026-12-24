@@ -1,11 +1,24 @@
 import React, { useState } from 'react';
 import PhoneCard from '../../components/PhoneCard';
 import phonesData from '../../data/phones';
+import CategoryCard from "../../components/CategoryCard";
+import categoriesData from "../../data/categories";
+import Essentials from "../../components/Essentials";
+import essentialsData from "../../data/essential";
+import Banner from '../../components/Banner';
+
 const Home = () => {
 
   const [phones, setPhones] = useState(phonesData);
+  const [categories, setCategories] = useState(categoriesData);
+   const [essentials, setEssentials] = useState(essentialsData);
+  
 
   return (
+    <>
+    {/* BANNER KA CODE */}
+     <Banner/>
+    
     <div className="phone-container">
 
       {phones.map((item) => (
@@ -16,6 +29,46 @@ const Home = () => {
       ))}
 
     </div>
+
+
+
+     <div className="category-container">
+
+      {categories.map((item) => (
+        <CategoryCard
+          key={item.id}
+          image={item.image}
+          name={item.name}
+        />
+      ))}
+
+    </div>
+
+
+
+    {/* essential part  */}
+
+
+ <div className="essentials-section">
+
+      <div className="essentials-grid">
+
+        {essentials.map((item) => (
+          <Essentials
+            key={item.id}
+            image={item.image}
+            title={item.title}
+            offer={item.offer}
+          />
+        ))}
+
+      </div>
+
+    </div>
+
+    
+    </>
+    
   );
 };
 

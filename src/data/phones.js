@@ -1,10 +1,14 @@
-import redmi from '../assets/images/redmi.png';
+import phone1 from '../assets/imges/redmi.png'
+import phone2 from '../assets/imges/samsung-a2.png'
+import phone3 from '../assets/imges/samsung-a4.png'
+import phone4 from '../assets/imges/samsung-c3.png'
+import phone5 from '../assets/imges/m33.png'
 
 
 const phones = [
   {
     id: 1,
-    image: "/",
+    image: phone1,
     name: "Galaxy S22 Ultra",
     price: 32999,
     oldPrice: 74999,
@@ -13,7 +17,7 @@ const phones = [
   },
   {
     id: 2,
-    image: "/images/phone2.png",
+    image: phone2,
     name: "Galaxy M13 (4GB | 64 GB)",
     price: 10499,
     oldPrice: 14999,
@@ -22,7 +26,7 @@ const phones = [
   },
   {
     id: 3,
-    image: "/images/phone3.png",
+    image: phone3,
     name: "Galaxy M33 (4GB | 64 GB)",
     price: 16999,
     oldPrice: 24999,
@@ -31,7 +35,7 @@ const phones = [
   },
   {
     id: 4,
-    image: "/images/phone4.png",
+    image: phone4,
     name: "Galaxy M53 (4GB | 64 GB)",
     price: 31999,
     oldPrice: 40999,
@@ -40,7 +44,7 @@ const phones = [
   },
   {
     id: 5,
-    image: "/images/phone5.png",
+    image: phone5,
     name: "Galaxy S22 Ultra",
     price: 67999,
     oldPrice: 85999,

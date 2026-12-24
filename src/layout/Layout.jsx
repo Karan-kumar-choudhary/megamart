@@ -1,15 +1,19 @@
-import React from 'react'
-import Header from './Header'
-import Footer from './Footer'
+import React from "react";
+import Header from "./Header";
+import Footer from "./Footer";
 
-const Layout = () => {
+const Layout = ({ children }) => {
   return (
-    <div>
-        <Header/>
-        
-        <Footer/>
-    </div>
-  )
-}
+    <>
+      <Header />
 
-export default Layout
+      <main>
+        {children}
+      </main>
+
+      <Footer />
+    </>
+  );
+};
+
+export default Layout;
