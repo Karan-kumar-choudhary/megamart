@@ -80,13 +80,13 @@ const Header = () => {
 
         {/* Right Section */}
         <div className="header-right">
-          <Link to="/auth" className="header-account">
-            <svg viewBox="0 0 24 24">
-              <circle cx="12" cy="8" r="4" />
-              <path d="M5 21v-2a7 7 0 0 1 14 0v2" />
-            </svg>
-            <span>Sign Up/Sign In</span>
-          </Link>
+          <Link to="/login" className="header-account">
+  <svg viewBox="0 0 24 24">
+    <circle cx="12" cy="8" r="4" />
+    <path d="M5 21v-2a7 7 0 0 1 14 0v2" />
+  </svg>
+  <span>Sign Up/Sign In</span>
+</Link>
 
           <Link to="/cart" className="header-cart">
             <svg viewBox="0 0 24 24">

@@ -5,7 +5,10 @@ import CategoryCard from "../../components/CategoryCard";
 import categoriesData from "../../data/categories";
 import Essentials from "../../components/Essentials";
 import essentialsData from "../../data/essential";
-import Banner from '../../components/Banner';
+import ImageCarousel from "../../components/ImageCarousel";
+import brandCarouselData from "../../data/brandCarouselData";
+import Banner from "../../components/Banner"
+
 
 const Home = () => {
 
@@ -41,6 +44,20 @@ const Home = () => {
           name={item.name}
         />
       ))}
+
+    </div>
+
+
+    {/* image cursol */}
+
+    <div className="App">
+
+      <ImageCarousel
+        items={brandCarouselData}
+        visibleItems={3}
+        autoPlay={true}
+        interval={3000}
+      />
 
     </div>
 
