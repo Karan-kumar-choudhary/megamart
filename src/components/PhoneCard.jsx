@@ -1,31 +1,40 @@
+
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const PhoneCard = ({ phone }) => {
   return (
-    <div className="phone-card">
+    <Link
+      to={`/product/${phone.id}`}
+      className="phone-card-link"
+    >
 
-      <div className="discount">
-        {phone.discount}
-      </div>
+      <div className="phone-card">
 
-      <div className="phone-image">
-        <img src={phone.image} alt={phone.name} />
-      </div>
-
-      <div className="phone-details">
-
-        <h3>{phone.name}</h3>
-
-        <div className="price">
-          <span>₹{phone.price}</span>
-          <del>₹{phone.oldPrice}</del>
+        <div className="discount">
+          {phone.discount}
         </div>
 
-        <p>Save - ₹{phone.saving}</p>
+        <div className="phone-image">
+          <img src={phone.image} alt={phone.name} />
+        </div>
+
+        <div className="phone-details">
+
+          <h3>{phone.name}</h3>
+
+          <div className="price">
+            <span>₹{phone.price}</span>
+            <del>₹{phone.oldPrice}</del>
+          </div>
+
+          <p>Save - ₹{phone.saving}</p>
+
+        </div>
 
       </div>
 
-    </div>
+    </Link>
   );
 };
 
