@@ -1,7 +1,7 @@
 import fruits1 from '../assets/imges/groceries.png'
 import fruits2 from '../assets/imges/mix-groceries.png'
 import fruits3 from '../assets/imges/pngegg 1.png'
-import fruits4 from '../assets/imges/Strawberry.png'
+import fruits4 from '../assets/imges/strawberry.png'
 import fruits5 from '../assets/imges/Mango.png'
 import fruits6 from '../assets/imges/cherry.png'
 
