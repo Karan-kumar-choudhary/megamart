@@ -2,7 +2,7 @@ import cosmetics from "../assets/imges/redmi.png";
 import fashion from "../assets/imges/image 3 (5).png";
 import electronics from "../assets/imges/Ellipse 41.png";
 import furniture from "../assets/imges/sofa.png";
-import beauty from "../assets/imges/Watch-icon.png";
+import beauty from "../assets/imges/watch-icon.png";
 import grocery from "../assets/imges/tree.png";
 import accessories from "../assets/imges/neckless.png";
 

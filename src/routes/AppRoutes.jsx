@@ -9,6 +9,7 @@ import Auth from "../pages/authh/Auth";
 import ProductDetails from "../pages/products/ProductDetails";
 import ProductDetails2 from "../pages/products/ProductDetails2";
 import CategoryProducts from "../components/CategoryProducts";
+import Cart from "../pages/cart/Cart";
 
 const AppRoutes = () => {
   return (
@@ -65,7 +66,14 @@ const AppRoutes = () => {
           </Layout>
         }
       />
-
+<Route
+  path="/cart"
+  element={
+    <Layout>
+      <Cart />
+    </Layout>
+  }
+/>
     </Routes>
   );
 };

@@ -1,38 +1,46 @@
+import cosmetics from "../assets/imges/redmi.png";
+import fashion from "../assets/imges/image 3 (5).png";
+import electronics from "../assets/imges/Ellipse 41.png";
+import furniture from "../assets/imges/sofa.png";
+import beauty from "../assets/imges/watch-icon.png";
+import grocery from "../assets/imges/tree.png";
+import accessories from "../assets/imges/neckless.png";
+
 const topCategories = [
   {
     id: "mobile",
     name: "Mobile",
-    image: "/images/mobile-category.png"
+    image: cosmetics
   },
   {
     id: "cosmetics",
     name: "Cosmetics",
-    image: "/images/cosmetics.png"
+    image: fashion
   },
   {
     id: "electronics",
     name: "Electronics",
-    image: "/images/electronics.png"
+    image: electronics
   },
   {
     id: "furniture",
     name: "Furniture",
-    image: "/images/furniture.png"
+    image: furniture
   },
   {
     id: "watches",
     name: "Watches",
-    image: "/images/watches.png"
+    image:beauty
   },
   {
     id: "decor",
     name: "Decor",
-    image: "/images/decor.png"
+    image: grocery
   },
   {
     id: "accessories",
     name: "Accessories",
-    image: "/images/accessories.png"
+    image: accessories
   }
 ];
 

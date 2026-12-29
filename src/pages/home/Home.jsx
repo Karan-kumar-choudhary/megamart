@@ -32,8 +32,7 @@ const Home = () => {
       <Banner />
 
 
-      {/* TOP CATEGORIES SECTION */}
-      <TopCategories />
+
 
 
       {/* MOBILE PHONES SECTION */}
@@ -50,17 +49,9 @@ const Home = () => {
 
 
       {/* EXISTING CATEGORY SECTION */}
-      <div className="category-container">
-
-        {categories.map((item) => (
-          <CategoryCard
-            key={item.id}
-            image={item.image}
-            name={item.name}
-          />
-        ))}
-
-      </div>
+ 
+            {/* TOP CATEGORIES SECTION */}
+      <TopCategories />
 
 
       {/* BRAND IMAGE CAROUSEL */}
