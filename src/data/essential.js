@@ -11,37 +11,37 @@ const essentialsData = [
   {
     id: 1,
     image: fruits1,
-    title: "Strawberry",
+    title: "vegitables",
     offer: "UP to 50% OFF",
   },
   {
     id: 2,
     image: fruits2,
-    title: "Apple",
+    title: "mix-fruits-vegitables",
     offer: "UP to 40% OFF",
   },
   {
     id: 3,
     image: fruits3,
-    title: "Mango",
+    title: "fruits",
     offer: "UP to 30% OFF",
   },
   {
     id: 4,
     image: fruits4,
-    title: "Orange",
+    title: "strawbery",
     offer: "UP to 25% OFF",
   },
   {
     id: 5,
     image: fruits5,
-    title: "Grapes",
+    title: "mango",
     offer: "UP to 45% OFF",
   },
   {
     id: 6,
     image: fruits6,
-    title: "Banana",
+    title: "chery",
     offer: "UP to 20% OFF",
   },
 ];

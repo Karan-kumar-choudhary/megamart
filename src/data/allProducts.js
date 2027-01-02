@@ -1,3 +1,17 @@
+import apple from "../assets/imges/image 9.png"
+import samsung from "../assets/imges/samsung-c3.png"
+import cosmatic from "../assets/imges/cosmatic.jpg"
+import cosmatic2 from "../assets/imges/cosmatices.jpg"
+import wachine from "../assets/imges/wachine.jpg"
+import head from "../assets/imges/headphones.jpg"
+import sofe from "../assets/imges/sofaaa.jpg"
+import chaier from "../assets/imges/chaier.jpg"
+import watch from "../assets/imges/samrt watch.jpg"
+import analog from "../assets/imges/analog watch.jpg"
+import plant from "../assets/imges/decor plant.jpg"
+import clock from "../assets/imges/clock.jpg"
+import neckless from "../assets/imges/designer nackless.jpg"
+import bag from "../assets/imges/handbag.jpg"
 
 
 
@@ -11,7 +25,7 @@ const allProducts = [
     category: "mobile",
     brand: "Apple",
     name: "Apple iPhone 16",
-    image: "/images/mobiles/iphone16.png",
+    image: apple,
     price: 69999,
     oldPrice: 79900,
     rating: 4.7,
@@ -30,7 +44,7 @@ const allProducts = [
     category: "mobile",
     brand: "Samsung",
     name: "Samsung Galaxy S25",
-    image: "/images/mobiles/samsung-s25.png",
+    image: samsung,
     price: 74999,
     oldPrice: 84999,
     rating: 4.6,
@@ -51,7 +65,7 @@ const allProducts = [
     category: "cosmetics",
     brand: "Nivea",
     name: "Refreshing Face Wash",
-    image: "/images/cosmetics/facewash.png",
+    image: cosmatic,
     price: 249,
     oldPrice: 299,
     rating: 4.4,
@@ -69,7 +83,7 @@ const allProducts = [
     category: "cosmetics",
     brand: "Nivea",
     name: "Daily Moisturizing Cream",
-    image: "/images/cosmetics/cream.png",
+    image: cosmatic2,
     price: 349,
     oldPrice: 399,
     rating: 4.5,
@@ -89,7 +103,7 @@ const allProducts = [
     category: "electronics",
     brand: "LG",
     name: "LG Washing Machine",
-    image: "/images/electronics/washing-machine.png",
+    image: wachine,
     price: 18999,
     oldPrice: 22999,
     rating: 4.5,
@@ -107,7 +121,7 @@ const allProducts = [
     category: "electronics",
     brand: "Sony",
     name: "Wireless Headphones",
-    image: "/images/electronics/headphones.png",
+    image: head,
     price: 2999,
     oldPrice: 3999,
     rating: 4.3,
@@ -127,7 +141,7 @@ const allProducts = [
     category: "furniture",
     brand: "HomeStyle",
     name: "Modern 3 Seater Sofa",
-    image: "/images/furniture/sofa.png",
+    image: sofe,
     price: 24999,
     oldPrice: 29999,
     rating: 4.6,
@@ -145,7 +159,7 @@ const allProducts = [
     category: "furniture",
     brand: "HomeStyle",
     name: "Modern Accent Chair",
-    image: "/images/furniture/chair.png",
+    image: chaier,
     price: 5999,
     oldPrice: 7999,
     rating: 4.2,
@@ -165,7 +179,7 @@ const allProducts = [
     category: "watches",
     brand: "Noise",
     name: "Smart Fitness Watch",
-    image: "/images/watches/smartwatch.png",
+    image: watch,
     price: 1999,
     oldPrice: 2999,
     rating: 4.3,
@@ -183,7 +197,7 @@ const allProducts = [
     category: "watches",
     brand: "Fossil",
     name: "Classic Analog Watch",
-    image: "/images/watches/analog.png",
+    image: analog,
     price: 4999,
     oldPrice: 5999,
     rating: 4.5,
@@ -203,7 +217,7 @@ const allProducts = [
     category: "decor",
     brand: "GreenHome",
     name: "Indoor Decorative Plant",
-    image: "/images/decor/plant.png",
+    image: plant,
     price: 499,
     oldPrice: 699,
     rating: 4.4,
@@ -221,7 +235,7 @@ const allProducts = [
     category: "decor",
     brand: "HomeDecor",
     name: "Modern Wall Clock",
-    image: "/images/decor/clock.png",
+    image: clock,
     price: 899,
     oldPrice: 1199,
     rating: 4.2,
@@ -241,7 +255,7 @@ const allProducts = [
     category: "accessories",
     brand: "FashionStyle",
     name: "Designer Necklace",
-    image: "/images/accessories/necklace.png",
+    image: neckless,
     price: 799,
     oldPrice: 999,
     rating: 4.3,
@@ -259,7 +273,7 @@ const allProducts = [
     category: "accessories",
     brand: "FashionStyle",
     name: "Women's Fashion Handbag",
-    image: "/images/accessories/handbag.png",
+    image: bag,
     price: 1499,
     oldPrice: 1999,
     rating: 4.5,
